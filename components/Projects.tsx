@@ -5,7 +5,7 @@ const projects = [
     title: "Portfolio Website",
     description: "My personal portfolio built with Next.js and Tailwind CSS.",
     tags: ["Next.js", "Tailwind", "Vercel"],
-    color: "bg-purple-100",
+    color: "bg-gradient-to-br from-purple-400 to-pink-400",
     github: "https://github.com/Anju94224/portfolio-website",
     demo: "https://portfolio-website-git-main-amna-noor-s-projects.vercel.app",
   },
@@ -13,7 +13,7 @@ const projects = [
     title: "Todo App",
     description: "A full-stack todo app with add, complete, and delete functionality. Data persists in MongoDB.",
     tags: ["React", "Node.js", "MongoDB"],
-    color: "bg-green-100",
+    color: "bg-gradient-to-br from-green-400 to-teal-400",
     github: "https://github.com/Anju94224/todo-app",
     demo: "https://todo-app-seven-gray-70.vercel.app",
   },
@@ -21,7 +21,7 @@ const projects = [
     title: "Weather App",
     description: "A real-time weather app that shows temperature, humidity, wind speed and more for any city worldwide. Built with Next.js and OpenWeatherMap API.",
     tags: ["Next.js", "API", "Tailwind CSS"],
-    color: "bg-sky-100",
+   color: "bg-gradient-to-br from-sky-400 to-blue-500",
     github: "https://github.com/Anju94224/weather-app",
     demo: "https://weather-app-opal-seven-92.vercel.app",
   },
@@ -49,7 +49,11 @@ export default function Projects() {
               whileHover={{ y: -8, scale: 1.02 }}
               transition={{ duration: 0.3 }}
             >
-              <div className={`${project.color} h-44`} />
+              <div className={`${project.color} h-44 flex items-center justify-center`}>
+  <h4 className="text-3xl font-bold text-slate-800 tracking-tight text-center px-4">
+    {project.title}
+  </h4>
+</div>
               <div className="p-6">
                 <h3 className="text-xl font-semibold text-slate-900 dark:text-white">{project.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-300">{project.description}</p>
